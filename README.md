@@ -1,3 +1,7 @@
+> ℹ️ Ce dépôt contient aussi **NFC Porte-clés**, une extension WordPress pour gérer
+> des porte-clés à tag NFC (fichier prêt à installer : `nfc-porte-cles.zip`).
+> Voir [`nfc-porte-cles/README.md`](nfc-porte-cles/README.md).
+
 # Mon Budget 💰
 
 Application web progressive (PWA) de gestion de budget personnel, en français québécois.
